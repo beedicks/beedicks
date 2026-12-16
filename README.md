@@ -14,6 +14,8 @@ Always learning, always building something, and open to remote work in AI develo
 | [**Phishing URL Classifier**](https://github.com/beedicks/phishing-url-classifier) | Random Forest model that catches 94% of phishing URLs across a 235K-URL dataset | Python · scikit-learn · pandas |
 | [**NetAegis**](https://github.com/beedicks/netaegis) | Portable network vulnerability scanner that runs from a USB drive, no install needed | Python · scapy · PyInstaller |
 | [**Security API Tools**](https://github.com/beedicks/security-api-tools) | Breach briefings, VirusTotal lookups, WHOIS/Shodan recon and Nmap scanning | Python · REST APIs |
+| [**Prompt Engineering Case Study**](https://github.com/beedicks/prompt-engineering-case-study) | Before-and-after LLM prompts: a 69-item generic checklist turned into a usable 10-item one | LLMs · prompt design |
+| [**Study Time Analysis**](https://github.com/beedicks/study-time-analysis) | Jupyter notebook testing whether study time predicts grades (spoiler: barely) | Python · pandas · seaborn |
 
 ### 🧰 Toolbox
 
