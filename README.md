@@ -1,12 +1,12 @@
-## Hey, I'm Brian Dixon 👋
+## Welcome to the workbench 🔧
 
-**Senior A/V Engineer by day, Python and AI developer by night (and, more and more, by day too).**
+**A/V engineer by trade, Python and AI tinkerer by habit - and lately, those two keep running into each other.**
 
-I lead the A/V team at a Chicago tradeshow production company, where I direct the largest and most technically complex shows out of 200+ events a year. Lately my job and my code have merged: I help build AI tools that plan LED video walls, simulate shows before load-in, run our inventory and shipping logistics through NetSuite, and power custom interactive games for corporate clients.
+I work in live event production, and more and more of my time goes into building tools that make the tech side run a little smoother. This is where I keep the projects I build along the way.
 
-I'm currently in Harper College's first AI Strategist certification cohort, and I'm looking for remote work in **AI development, automation and solutions engineering**.
+Always learning, always building something, and open to remote work in AI development and automation.
 
-### 🔧 Featured projects
+### 📂 Featured projects
 
 | Project | What it does | Built with |
 |---|---|---|
@@ -19,7 +19,7 @@ I'm currently in Harper College's first AI Strategist certification cohort, and 
 
 **AI & data:** LLMs, prompt engineering, AI agents, scikit-learn, pandas, NumPy, Jupyter
 **Code:** Python, REST APIs, Git, PyInstaller, PowerShell
-**Production:** LED video walls, show control and simulation, live audio, Final Cut Pro, Adobe Audition
+**Production:** live A/V, audio processing, Final Cut Pro, Adobe Audition
 **IT:** Active Directory, Okta, networking, endpoint management
 **Also:** FAA Part 107 certified drone pilot 🚁
 
