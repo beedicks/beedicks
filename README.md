@@ -10,7 +10,7 @@ Always learning, always building something, and open to remote work in AI develo
 
 | Project | What it does | Built with |
 |---|---|---|
-| [**BD-13**](https://github.com/beedicks/bd13-discord-gm-bot) | Discord bot that runs live tabletop RPG sessions: Claude-written session recaps, a real-time voice changer and automatic sound effects | Python · Claude API · discord.py · pedalboard |
+| [**BD-13**](https://github.com/beedicks/bd13-discord-gm-bot) | Discord toolkit anyone can use to run a tabletop campaign: a setup wizard, six game systems, Claude-written session recaps and a real-time voice changer | Python · Claude API · discord.py · pedalboard · pytest |
 | [**Phishing URL Classifier**](https://github.com/beedicks/phishing-url-classifier) | Random Forest model that catches 94% of phishing URLs across a 235K-URL dataset | Python · scikit-learn · pandas |
 | [**NetAegis**](https://github.com/beedicks/netaegis) | Portable network vulnerability scanner that runs from a USB drive, no install needed | Python · scapy · PyInstaller |
 | [**Security API Tools**](https://github.com/beedicks/security-api-tools) | Breach briefings, VirusTotal lookups, WHOIS/Shodan recon and Nmap scanning | Python · REST APIs |
