@@ -1,8 +1,8 @@
 ## Welcome to the workbench
 
-I'm an A/V engineer who writes Python. At work, that usually means figuring out which part of a production workflow I can automate. At home, it apparently means building a Discord bot to run a tabletop game.
+I'm a Senior A/V Engineer and team lead who writes Python to make live events easier to run. I co-developed an AI workflow that helps our A/V and IT teams plan equipment, flag scheduling conflicts and prepare shipping reports.
 
-I'm open to remote work in AI development and automation.
+I'm open to fully remote roles in AI workflow automation, implementation and systems integration.
 
 ### [NOVA](https://github.com/beedicks/nova-local-ai) • Local voice assistant
 
@@ -13,6 +13,8 @@ I can test the assistant's decisions without firing up a model or talking into a
 ### [BD-13](https://github.com/beedicks/bd13-discord-gm-bot) • Discord toolkit for game masters
 
 I wanted to run a scene without stopping to dig through audio folders or scroll through notes. BD-13 handles music and sound cues, keeps track of the table and can turn rough session notes into a recap using Claude.
+
+I deployed BD-13 on my Discord server and use it in live sessions with my players. I handle the fixes and updates myself.
 
 The [rules modules](https://github.com/beedicks/bd13-discord-gm-bot/tree/main/systems) let six different game systems share the same bot. The [tests](https://github.com/beedicks/bd13-discord-gm-bot/tree/main/tests) cover setup and commands, including the rules and sound cues.
 
