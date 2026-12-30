@@ -1,6 +1,8 @@
 ## Welcome to the workbench
 
-I'm a Senior A/V Engineer and team lead who writes Python to make live events easier to run. I co-developed an AI workflow that helps our A/V and IT teams plan equipment, flag scheduling conflicts and prepare shipping reports.
+I'm a Senior A/V Engineer and team lead who builds software to solve real-world operational problems. My professional work includes Python development, AI-powered workflow automation, enterprise systems integration and interactive applications.
+
+Outside of work, I develop independent projects exploring artificial intelligence, automation, cybersecurity and data processing.
 
 I'm open to fully remote roles in AI workflow automation, implementation and systems integration.
 
